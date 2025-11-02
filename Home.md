@@ -1,5 +1,3 @@
-* **New!** the map has moved to http://joric.github.io/folon (the maps repository went lib only, also easier to track issues).
-
 The map was updated to Fallout London 1.03 (2025-09-30).
 
 * Live map: https://joric.github.io/folon/
