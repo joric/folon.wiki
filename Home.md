@@ -61,7 +61,7 @@ To install updates, go to https://www.gog.com/en/game/fallout_london, download G
 
 * Download BAE (Bethesda Archive Extractor) from https://www.nexusmods.com/fallout4/mods/78/
 * Extract the map image (`WorldMap_d.DDS`), it's in the `textures13.ba` (e.g. search in `*textures.ba2` by "pip-boy").
-* Use [gentiles.py](https://github.com/joric/maps/blob/main/fallout-london/scripts/gentiles.py) to make tiles: `py gentiles.py -t png -w 512 WorldMap_d.DDS 0-2 ..\tiles\LondonWorld`.
+* Use `gentiles.py` to make tiles: `py gentiles.py -t png -w 512 WorldMap_d.DDS 0-2 ..\tiles\LondonWorld`.
 
 ### Markers
 
@@ -128,7 +128,7 @@ There may be a discrepancy between the Editor ID numeration and perk names. Ther
 Property | Dan Rage in Hackney | Dan Rage in London
 ---|---|---
 Image | ![dan rage in hackney](https://github.com/user-attachments/assets/a010b6da-9903-4c30-bcff-a57643c4f9e4) | ![dan rage in london](https://github.com/user-attachments/assets/72ee19d8-79ef-43bb-812a-9bd366e6be40)
-RefID | [072DA509](https://joric.github.io/maps/fallout-london/#072DA509) | [072DBCF8](https://joric.github.io/maps/fallout-london/#072DBCF8)
+RefID | [072DA509](https://joric.github.io/folon/#072DA509) | [072DBCF8](https://joric.github.io/folon/#072DBCF8)
 EditorID | PerkMagAstoundinglyAwesomeTales13 | PerkMagAstoundinglyAwesomeTales12
 Perk ID | 00169698 | 00169696
 Perk Name | Dan Rage 10 | Dan Rage 13 
@@ -193,7 +193,7 @@ If we look in the Oil (001BF732) references, there is no QUST but there is an IN
 Processing all those references could be tricky. The map collects script "fragments" that refer to quest items
 and adds related quests to the item popup, e.g. "Jail Key" is a fragment of "L'appel du Vide" quest (since [8b3c5d2e](https://github.com/joric/maps/commit/8b3c5d2eb8265dd857bb1c5a3eae2b3a254656e7)).
 
-In "Lay of the land" (QUST 0729B7E4) the main issue is that quest depends on Smythe's Calling Card ([0729B95C](https://joric.github.io/maps/fallout-london/#0729B95C)) that falls through the grating die to physics glitch.
+In "Lay of the land" (QUST 0729B7E4) the main issue is that quest depends on Smythe's Calling Card ([0729B95C](https://joric.github.io/folon/#0729B95C)) that falls through the grating die to physics glitch.
 Picking up the card sets quest stage to 40 (there's a script in the card item).
 Looking for the quest name in search reveals the card and helps to figure out what we need to continue the quest ([Reddit](https://www.reddit.com/r/fallout4london/comments/1eczz5e/lay_of_the_land_quest_how_do_i_explore_the_crash/)).
 
