@@ -74,8 +74,6 @@ There are other tools (see the [Tools](https://github.com/joric/maps/wiki/Tools)
 * Alternatively, you can just click on *.fo4pas file and it launches xEdit and runs export automatically (see [#655](https://github.com/TES5Edit/TES5Edit/issues/655))
 * While in xEdit, you can also play with a built-in [Worldspace browser](https://github.com/TES5Edit/TES5Edit/blob/dev-4.1.6/Build/Edit%20Scripts/Worldspace%20browser.pas) script (press Alt+F3 to see markers/locations).
 
-The result is here: [markers.json](https://github.com/joric/maps/blob/main/fallout-london/markers.json) (I also export some of the Worldspace transformations info).
-
 Markers are "placed objects" in the worldspace cells so their object signature is REFR.
 They can be found in by collecting references to "Map Marker" entries, they have Form ID 0x10 and "STAT" signature ("Static" subtree), click on the "References" tab to see all references in xEdit.
 
