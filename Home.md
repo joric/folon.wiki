@@ -5,9 +5,9 @@ The map was updated to Fallout London 1.03 (2025-09-30).
 
 ## The Map
 
-* Link by name (you can use underscores and/or spaces): https://joric.github.io/maps/fallout-london/#Arthur_Mountbatten
-* You can also use reference or form ID (load order prefix is optional): https://joric.github.io/maps/fallout-london/#2C1EDC
-* You can link to search results (click "search results" to copy): https://joric.github.io/maps/fallout-london/#search/Arthur
+* Link by name (you can use underscores and/or spaces): https://joric.github.io/folon/#Arthur_Mountbatten
+* You can also use reference or form ID (load order prefix is optional): https://joric.github.io/folon/#2C1EDC
+* You can link to search results (click "search results" to copy): https://joric.github.io/folon/#search/Arthur
 * You can Ctrl-click or middle-click on a quest or on the inventory item to go directly to its [Fallout Wiki page](https://fallout.wiki/wiki/Mod:Fallout_London/There_You_Are).
  
 ### Keyboard Shortcuts
