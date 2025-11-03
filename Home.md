@@ -285,9 +285,6 @@ There's also a Google Earth remapping project ([Google Earth](https://earth.goog
 
 Also someone updated an earlier Google map that has the other fallout games to include the FOLON ([Google Maps](https://www.google.com/maps/d/viewer?mid=1GP3QtQFvcDiezEVWJ-VnteAULXs&ll=50.314282430363896%2C-6.951493374725468&z=8)).
 
-## Tools
-
-See the [[Tools]] article.
 
 ## References
 
