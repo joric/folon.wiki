@@ -243,8 +243,8 @@ The map saves your local settings in the local data. You can also export setting
 It's very hard to remap markers to the real London. The game map is distorted but if we match bounds and move a few markers we could build an improvised warp mesh that moves other markers.
 
 * Video: https://youtu.be/v26xYROaxyo
-* Playground: https://joric.github.io/maps/examples/remap/
-* Export script: [Export GeoMarkers.fo4pas](https://github.com/joric/maps/blob/main/examples/data/Export%20GeoMarkers.fo4pas)
+* Playground: https://joric.github.io/folon/examples/remap/
+* Export script: [Export GeoMarkers.fo4pas](https://github.com/joric/folon/blob/main/examples/remap/Export%20GeoMarkers.fo4pas)
 
 [![](http://img.youtube.com/vi/v26xYROaxyo/hqdefault.jpg)](https://youtu.be/v26xYROaxyo)
 
