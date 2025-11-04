@@ -56,7 +56,7 @@ To install updates, go to https://www.gog.com/en/game/fallout_london, download G
 
 * To export markers: copy (symlink) `Export Markers.fo4pas` to the FO4Edit scripts directory, **make sure the symlink (or copy) has .pas extension**. Run FO4Edit, Press Ctrl+Shift+D. It exports `../data/markers.json` (relative to `FO4Edit.exe`).
 * To add new marker entities, search for item id in FO4Edit, learn the export script source on how to add items.
-* To find entities in the game, use `player.moveto <ref_id>` to teleport, open console, click item, see id.
+* To find entities in the game, use `player.moveto <ref_id>` to teleport, open console, click objects around, see id.
 
 ### Images
 
