@@ -64,7 +64,7 @@ To install updates, go to https://www.gog.com/en/game/fallout_london, download G
 * Extract the map image (`WorldMap_d.DDS`), it's in `LondonWorldSpace - Textures13.ba2` (e.g. search in files by "pip-boy").
 * Use `gentiles.py` to make tiles: `py gentiles.py -t png -w 512 WorldMap_d.DDS 0-2 ..\tiles\LondonWorld`.
 * For marker images, use [JPEX](https://github.com/jindrapetrik/jpexs-decompiler/releases/) to save shapes from `LondonWorldSpace - Interface.ba2\Interface\Pipboy_MapPage.swf` 
-* You can use `other/SymbolClass` mapping to map marker names to sprite numbers, but there's no ref_id mapping there.
+* You can export `symbolClass` csv mapping to map shape names to markers by TNAM (not 100% reliable, needs some editing).
 
 ### Markers
 
