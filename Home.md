@@ -63,6 +63,7 @@ To install updates, go to https://www.gog.com/en/game/fallout_london, download G
 * Download BAE (Bethesda Archive Extractor) from https://www.nexusmods.com/fallout4/mods/78/
 * Extract the map image (`WorldMap_d.DDS`), it's in the `textures13.ba` (e.g. search in `*textures.ba2` by "pip-boy").
 * Use `gentiles.py` to make tiles: `py gentiles.py -t png -w 512 WorldMap_d.DDS 0-2 ..\tiles\LondonWorld`.
+* For marker images, use [JPEX](https://github.com/jindrapetrik/jpexs-decompiler/releases/) to save shapes from `LondonWorldSpace - Interface.ba2\Interface\Pipboy_MapPage.swf` 
 
 ### Markers
 
