@@ -246,7 +246,6 @@ It's very hard to remap markers to the real London. The game map is distorted bu
 
 * Video: https://youtu.be/v26xYROaxyo
 * Playground: https://joric.github.io/folon/remap/
-* Export script: [Export GeoMarkers.fo4pas](https://github.com/joric/folon/blob/main/scripts/Export%20GeoMarkers.fo4pas)
 
 [![](http://img.youtube.com/vi/v26xYROaxyo/hqdefault.jpg)](https://youtu.be/v26xYROaxyo)
 
