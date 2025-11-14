@@ -2,7 +2,7 @@ The map was updated to Fallout London 1.03 (2025-09-30).
 
 * Live map: https://joric.github.io/folon/
 * Source code: https://github.com/joric/folon
-* Report issues here: https://github.com/joric/folon/issues
+* Issue tracker: https://github.com/joric/folon/issues
 
 ## The Map
 
