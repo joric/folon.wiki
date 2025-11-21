@@ -50,7 +50,7 @@ It's also recommended to disable weapon debris (you can do it in the graphics se
 
 ## Development
 
-To install updates, go to https://www.gog.com/en/game/fallout_london, download GOG Galaxy, "install" the game (it's not the game but rather another installer) into temporary directory (e.g. "E:\Games\Fallout London"), then run the game from GOG Galaxy launcher and click update, the game installs into Fallout 4 directory, e.g. "E:\Games\Fallout 4 GOTY"), then run the game from the launcher as usual. Note you can't play original Fallout 4 with Fallout London installed in the same location.
+To install updates, go to https://www.gog.com/en/game/fallout_london, download GOG Galaxy, "install" the game (it's not the game but rather another installer) into temporary directory (e.g. "E:\Games\Fallout London"), then run the game from GOG Galaxy launcher and click update, the game installs into Fallout 4 directory, e.g. "E:\Games\Fallout 4 GOTY"), then run the game from the launcher as usual. Note that you can't play original Fallout 4 with the Fallout London mod installed in the same location.
 
 ### TL;DR
 
